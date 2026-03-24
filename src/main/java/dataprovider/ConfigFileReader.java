@@ -19,7 +19,6 @@ public class ConfigFileReader {
     public ConfigFileReader() {
         String environment = DEFAULT_ENV;
         String propertyFilePath = CONFIG_PATH + "config_" + environment + ".properties";
-
         try (BufferedReader reader = new BufferedReader(new FileReader(propertyFilePath))) {
             properties = new Properties();
             properties.load(reader);
